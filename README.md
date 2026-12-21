@@ -103,11 +103,22 @@ Our live system also runs an active MitM inline on PCS between the master BMS an
 
 ## Connection diagrams
 
-The reference photo is from our installation:
+Reference photos from our installation:
 
-![image](https://github.com/user-attachments/assets/028cd742-215c-413f-8b7b-e5a3d417ff13)
+### Main battery: PCS port and Y-splitter
+
+The main battery's InterCAN IN port is empty, its InterCAN OUT port connects to Pack 2 IN, and its PCS port connects to the 500 kbps Y-splitter.
+
+![Main battery with an empty InterCAN IN port, InterCAN OUT connected to Pack 2, and PCS connected to the Y-splitter](images/master-pcs-y-splitter.png)
 
 Additional connection diagrams are available on the [project wiki](https://github.com/Psynosaur/esphome-deye-bms/wiki#connection-diagram).
+
+### Supplementary battery: InterCAN ESP on OUT
+
+The supplementary battery's IN port connects to the previous battery's OUT port. Our 250 kbps InterCAN ESP is connected to this supplementary's OUT port.
+
+![Supplementary battery with the 250 kbps InterCAN ESP connected to its OUT port](images/slave-intercan-esp-at-out.png)
+
 
 ## Thanks
 
