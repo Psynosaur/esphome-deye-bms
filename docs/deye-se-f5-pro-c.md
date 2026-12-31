@@ -111,3 +111,4 @@ Long-term stability and wake-up compatibility
 have not yet been verified.
 
 Tested by Viliam Matko, December 2026.
+
